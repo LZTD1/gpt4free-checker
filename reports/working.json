@@ -1,20 +1,104 @@
 [
   {
+    "provider": "BlackForestLabs_Flux1Dev",
+    "model": "flux-dev",
+    "capability": "image",
+    "response_time": 42.504
+  },
+  {
+    "provider": "BlackForestLabs_Flux1Dev",
+    "model": "flux",
+    "capability": "image",
+    "response_time": 22.648
+  },
+  {
+    "provider": "Gemini",
+    "model": "gemini-3.5-flash-lite",
+    "capability": "text",
+    "response_time": 22.029
+  },
+  {
+    "provider": "Gemini",
+    "model": "gemini-2.0",
+    "capability": "text",
+    "response_time": 20.376
+  },
+  {
+    "provider": "Gemini",
+    "model": "gemini-2.0-flash",
+    "capability": "text",
+    "response_time": 20.335
+  },
+  {
     "provider": "Gemini",
     "model": "gemini-2.0-flash-thinking",
     "capability": "text",
-    "response_time": 21.026
+    "response_time": 21.631
   },
   {
-    "provider": "Perplexity",
-    "model": "grok",
+    "provider": "Gemini",
+    "model": "gemini-2.0-flash-thinking-with-apps",
     "capability": "text",
-    "response_time": 0.943
+    "response_time": 20.657
+  },
+  {
+    "provider": "Gemini",
+    "model": "gemini-2.5-flash",
+    "capability": "text",
+    "response_time": 22.031
+  },
+  {
+    "provider": "Gemini",
+    "model": "gemini-3.1-flash-lite",
+    "capability": "text",
+    "response_time": 20.193
+  },
+  {
+    "provider": "Gemini",
+    "model": "gemini-3.5-flash",
+    "capability": "text",
+    "response_time": 22.03
+  },
+  {
+    "provider": "Gemini",
+    "model": "gemini-3.5-flash-thinking",
+    "capability": "text",
+    "response_time": 20.576
+  },
+  {
+    "provider": "Gemini",
+    "model": "gemini-3.6-flash-thinking",
+    "capability": "text",
+    "response_time": 22.025
+  },
+  {
+    "provider": "Gemini",
+    "model": "gemini-auto",
+    "capability": "text",
+    "response_time": 20.135
+  },
+  {
+    "provider": "Gemini",
+    "model": "gemini-3.5-flash-thinking-lite",
+    "capability": "text",
+    "response_time": 44.286
+  },
+  {
+    "provider": "Gemini",
+    "model": "gemini-3.5-flash-lite-thinking",
+    "capability": "text",
+    "response_time": 21.025
+  },
+  {
+    "provider": "Gemini",
+    "model": "gemini-flash-lite",
+    "capability": "text",
+    "response_time": 41.072
   },
   {
     "provider": "Yqcloud",
     "model": "gpt-4",
     "capability": "text",
-    "response_time": 21.028
+    "response_time": 43.047
   }
 ]
