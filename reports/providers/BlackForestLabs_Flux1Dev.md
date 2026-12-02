@@ -4,26 +4,26 @@
 - **URL:** https://black-forest-labs-flux-1-dev.hf.space
 - **Models:** 2
 - **Working tests:** 2 / 2
-- **Avg response time:** 32.29s
+- **Avg response time:** 42.78s
 
 ## Per-model results
 
 | Model | Capability | Status | Time | Notes |
 | --- | --- | :---: | ---: | --- |
-| `flux` | image | ✅ `ok` | 22.64s | Valid image generation output |
-| `flux-dev` | image | ✅ `ok` | 41.95s | Valid image generation output |
+| `flux` | image | ✅ `ok` | 43.53s | Valid image generation output |
+| `flux-dev` | image | ✅ `ok` | 42.03s | Valid image generation output |
 
 ## Sample successful responses
 
 ### `flux-dev` — image
 
 ```
-/media/1796064282_a_single_red_apple_on_a_white_background,_minimalist_be34ee162459b6ef.webp?url=htt
+/media/1796175593_a_single_red_apple_on_a_white_background,_minimalist_836da6a9eeb8dcb3.webp?url=htt
 ```
 
 ### `flux` — image
 
 ```
-/media/1796064345_a_single_red_apple_on_a_white_background,_minimalist_d4a410c96487184a.webp?url=htt
+/media/1796175655_a_single_red_apple_on_a_white_background,_minimalist_0c5a5e92605dc386.webp?url=htt
 ```
 
