@@ -3,62 +3,88 @@
 - **Label:** Google Gemini
 - **URL:** https://gemini.google.com
 - **Models:** 17
-- **Working tests:** 1 / 17
-- **Avg response time:** 21.03s
+- **Working tests:** 14 / 17
+- **Avg response time:** 27.57s
 
 ## Per-model results
 
 | Model | Capability | Status | Time | Notes |
 | --- | --- | :---: | ---: | --- |
+| `gemini-2.0` | text | ✅ `ok` | 21.03s | contains expected token 'PONG' |
+| `gemini-2.0-flash` | text | ✅ `ok` | 20.37s | contains expected token 'PONG' |
 | `gemini-2.0-flash-thinking` | text | ✅ `ok` | 21.03s | contains expected token 'PONG' |
-| `gemini-2.0` | text | ❌ `rate_limited` | 43.40s | RateLimitError: Response 429: <!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
-<html>
-<head><meta http-equiv="content-type" content="text/html; c |
-| `gemini-2.0-flash` | text | ❌ `rate_limited` | 43.49s | RateLimitError: Response 429: <!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
-<html>
-<head><meta http-equiv="content-type" content="text/html; c |
-| `gemini-2.0-flash-thinking-with-apps` | text | ❌ `rate_limited` | 22.34s | RateLimitError: Response 429: <!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
-<html>
-<head><meta http-equiv="content-type" content="text/html; c |
-| `gemini-2.5-flash` | text | ❌ `rate_limited` | 43.38s | RateLimitError: Response 429: <!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
-<html>
-<head><meta http-equiv="content-type" content="text/html; c |
+| `gemini-2.0-flash-thinking-with-apps` | text | ✅ `ok` | 42.89s | contains expected token 'PONG' |
+| `gemini-2.5-flash` | text | ✅ `ok` | 22.21s | contains expected token 'PONG' |
+| `gemini-3.1-flash-lite` | text | ✅ `ok` | 20.14s | contains expected token 'PONG' |
+| `gemini-3.5-flash` | text | ✅ `ok` | 43.99s | contains expected token 'PONG' |
+| `gemini-3.5-flash-lite` | text | ✅ `ok` | 20.26s | contains expected token 'PONG' |
+| `gemini-3.5-flash-lite-thinking` | text | ✅ `ok` | 22.03s | contains expected token 'PONG' |
+| `gemini-3.5-flash-thinking` | text | ✅ `ok` | 22.02s | contains expected token 'PONG' |
+| `gemini-3.5-flash-thinking-lite` | text | ✅ `ok` | 21.63s | contains expected token 'PONG' |
+| `gemini-3.6-flash-thinking` | text | ✅ `ok` | 43.05s | contains expected token 'PONG' |
+| `gemini-auto` | text | ✅ `ok` | 43.32s | contains expected token 'PONG' |
+| `gemini-flash-lite` | text | ✅ `ok` | 22.03s | contains expected token 'PONG' |
 | `gemini-2.5-pro` | text | ❌ `api_error` | 0.00s | MissingAuthError: Gemini session is unauthenticated; model 'gemini-3.1-pro' would fall back to Flash |
-| `gemini-3.1-flash-lite` | text | ❌ `rate_limited` | 43.59s | RateLimitError: Response 429: <!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
-<html>
-<head><meta http-equiv="content-type" content="text/html; c |
 | `gemini-3.1-pro` | text | ❌ `api_error` | 0.00s | MissingAuthError: Gemini session is unauthenticated; model 'gemini-3.1-pro' would fall back to Flash |
-| `gemini-3.5-flash` | text | ❌ `rate_limited` | 43.42s | RateLimitError: Response 429: <!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
-<html>
-<head><meta http-equiv="content-type" content="text/html; c |
-| `gemini-3.5-flash-lite` | text | ❌ `rate_limited` | 43.41s | RateLimitError: Response 429: <!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
-<html>
-<head><meta http-equiv="content-type" content="text/html; c |
-| `gemini-3.5-flash-lite-thinking` | text | ❌ `rate_limited` | 43.43s | RateLimitError: Response 429: <!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
-<html>
-<head><meta http-equiv="content-type" content="text/html; c |
-| `gemini-3.5-flash-thinking` | text | ❌ `rate_limited` | 44.29s | RateLimitError: Response 429: <!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
-<html>
-<head><meta http-equiv="content-type" content="text/html; c |
-| `gemini-3.5-flash-thinking-lite` | text | ❌ `rate_limited` | 43.40s | RateLimitError: Response 429: <!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
-<html>
-<head><meta http-equiv="content-type" content="text/html; c |
-| `gemini-3.6-flash` | image | ❌ `rate_limited` | 22.55s | RateLimitError: Response 429: <!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
-<html>
-<head><meta http-equiv="content-type" content="text/html; c |
-| `gemini-3.6-flash-thinking` | text | ❌ `rate_limited` | 22.35s | RateLimitError: Response 429: <!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
-<html>
-<head><meta http-equiv="content-type" content="text/html; c |
-| `gemini-auto` | text | ❌ `rate_limited` | 22.75s | RateLimitError: Response 429: <!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
-<html>
-<head><meta http-equiv="content-type" content="text/html; c |
-| `gemini-flash-lite` | text | ❌ `rate_limited` | 44.47s | RateLimitError: Response 429: <!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
-<html>
-<head><meta http-equiv="content-type" content="text/html; c |
+| `gemini-3.6-flash` | image | ❌ `exception` | 21.06s | NoMediaResponseError: No media response from Gemini |
 
 ## Sample successful responses
 
+### `gemini-3.5-flash-lite` — text
+
+```
+PONG
+```
+
+### `gemini-2.0` — text
+
+```
+PONG
+```
+
+### `gemini-2.0-flash` — text
+
+```
+PONG
+```
+
 ### `gemini-2.0-flash-thinking` — text
+
+```
+PONG
+```
+
+### `gemini-2.0-flash-thinking-with-apps` — text
+
+```
+PONG
+```
+
+### `gemini-2.5-flash` — text
+
+```
+PONG
+```
+
+### `gemini-3.1-flash-lite` — text
+
+```
+PONG
+```
+
+### `gemini-3.5-flash` — text
+
+```
+PONG
+```
+
+### `gemini-3.5-flash-thinking` — text
+
+```
+PONG
+```
+
+### `gemini-3.6-flash-thinking` — text
 
 ```
 PONG
