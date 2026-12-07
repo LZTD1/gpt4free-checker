@@ -1,21 +1,21 @@
 # g4f providers — daily test report
 
-_Generated: `2026-12-06T16:26:03.775942+00:00`_
+_Generated: `2026-12-07T01:01:10.797312+00:00`_
 
 ## Overview
 
-- **Providers:** 1 / 36 working
+- **Providers:** 3 / 36 working
 - **Models discovered:** 204
 - **Tests run:** 204
-- **Successful:** 14 (6.86%)
-- **Avg response time (OK):** 24.065s
+- **Successful:** 17 (8.33%)
+- **Avg response time (OK):** 23.701s
 
 ## Results by capability
 
 | Capability | Working |
 | --- | ---: |
-| text | 14 |
-| image | 0 |
+| text | 15 |
+| image | 2 |
 | audio | 0 |
 | video | 0 |
 
@@ -23,21 +23,21 @@ _Generated: `2026-12-06T16:26:03.775942+00:00`_
 
 | Status | Count |
 | --- | ---: |
-| `exception` | 82 |
-| `invalid` | 46 |
+| `exception` | 81 |
+| `invalid` | 45 |
 | `timeout` | 41 |
-| `api_error` | 14 |
-| `ok` | 14 |
+| `ok` | 17 |
+| `api_error` | 12 |
 | `empty` | 5 |
-| `rate_limited` | 1 |
-| `http_error` | 1 |
+| `rate_limited` | 3 |
 
 ## Providers
 
 | Provider | Models | OK | Fail | Avg time | Capabilities | Status |
 | --- | ---: | ---: | ---: | ---: | --- | :---: |
-| [ Gemini ](providers/Gemini.md) | 17 | 14 | 3 | 24.07s | text | ✅ |
-| [ BlackForestLabs_Flux1Dev ](providers/BlackForestLabs_Flux1Dev.md) | 2 | 0 | 2 | — | — | ❌ |
+| [ BlackForestLabs_Flux1Dev ](providers/BlackForestLabs_Flux1Dev.md) | 2 | 2 | 0 | 42.44s | image | ✅ |
+| [ Gemini ](providers/Gemini.md) | 17 | 14 | 3 | 21.18s | text | ✅ |
+| [ Yqcloud ](providers/Yqcloud.md) | 1 | 1 | 0 | 21.56s | text | ✅ |
 | [ BlackForestLabs_Flux1KontextDev ](providers/BlackForestLabs_Flux1KontextDev.md) | 0 | 0 | 0 | — | — | ❌ |
 | [ CachedSearch ](providers/CachedSearch.md) | 0 | 0 | 0 | — | — | ❌ |
 | [ Claude ](providers/Claude.md) | 0 | 0 | 0 | — | — | ❌ |
@@ -71,4 +71,3 @@ _Generated: `2026-12-06T16:26:03.775942+00:00`_
 | [ Qwen ](providers/Qwen.md) | 23 | 0 | 23 | — | — | ❌ |
 | [ StabilityAI_SD35Large ](providers/StabilityAI_SD35Large.md) | 1 | 0 | 1 | — | — | ❌ |
 | [ TeachAnything ](providers/TeachAnything.md) | 1 | 0 | 1 | — | — | ❌ |
-| [ Yqcloud ](providers/Yqcloud.md) | 1 | 0 | 1 | — | — | ❌ |
