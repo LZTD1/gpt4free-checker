@@ -10,28 +10,32 @@
 
 | Model | Capability | Status | Time | Notes |
 | --- | --- | :---: | ---: | --- |
-| `auto` | text | ❌ `timeout` | 45.00s | Timeout limit exceeded |
-| `gpt-4` | text | ❌ `exception` | 43.55s | Exception: 
-                ---------------------
-                Failed to connect to browser
-                ---------------------
-                One of the  |
+| `auto` | text | ❌ `timeout` | 64.79s | Timeout limit exceeded |
+| `gpt-4` | text | ❌ `timeout` | 45.00s | Timeout limit exceeded |
 | `gpt-4.1` | text | ❌ `timeout` | 45.00s | Timeout limit exceeded |
 | `gpt-4.1-mini` | text | ❌ `timeout` | 45.00s | Timeout limit exceeded |
-| `gpt-4.5` | text | ❌ `exception` | 42.61s | Exception: 
+| `gpt-4.5` | text | ❌ `timeout` | 45.00s | Timeout limit exceeded |
+| `gpt-4o` | text | ❌ `exception` | 43.41s | Exception: 
                 ---------------------
                 Failed to connect to browser
                 ---------------------
                 One of the  |
-| `gpt-4o` | text | ❌ `timeout` | 64.94s | Timeout limit exceeded |
-| `gpt-4o-mini` | text | ❌ `timeout` | 63.20s | Timeout limit exceeded |
-| `gpt-5` | text | ❌ `timeout` | 64.59s | Timeout limit exceeded |
+| `gpt-4o-mini` | text | ❌ `timeout` | 63.26s | Timeout limit exceeded |
+| `gpt-5` | text | ❌ `timeout` | 64.77s | Timeout limit exceeded |
 | `gpt-5-1` | text | ❌ `timeout` | 45.00s | Timeout limit exceeded |
 | `gpt-5-2` | text | ❌ `timeout` | 45.00s | Timeout limit exceeded |
 | `gpt-image` | image | ❌ `timeout` | 45.00s | Timeout limit exceeded |
-| `o1` | text | ❌ `timeout` | 63.43s | Timeout limit exceeded |
-| `o1-mini` | text | ❌ `timeout` | 45.00s | Timeout limit exceeded |
-| `o3-mini` | text | ❌ `timeout` | 63.53s | Timeout limit exceeded |
-| `o3-mini-high` | text | ❌ `timeout` | 63.16s | Timeout limit exceeded |
-| `o4-mini` | text | ❌ `timeout` | 45.00s | Timeout limit exceeded |
-| `o4-mini-high` | text | ❌ `timeout` | 63.33s | Timeout limit exceeded |
+| `o1` | text | ❌ `timeout` | 45.00s | Timeout limit exceeded |
+| `o1-mini` | text | ❌ `exception` | 44.61s | Exception: 
+                ---------------------
+                Failed to connect to browser
+                ---------------------
+                One of the  |
+| `o3-mini` | text | ❌ `timeout` | 63.22s | Timeout limit exceeded |
+| `o3-mini-high` | text | ❌ `timeout` | 45.00s | Timeout limit exceeded |
+| `o4-mini` | text | ❌ `exception` | 44.54s | Exception: 
+                ---------------------
+                Failed to connect to browser
+                ---------------------
+                One of the  |
+| `o4-mini-high` | text | ❌ `timeout` | 64.85s | Timeout limit exceeded |
