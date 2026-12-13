@@ -1,21 +1,21 @@
 # g4f providers — daily test report
 
-_Generated: `2026-12-12T22:48:28.412287+00:00`_
+_Generated: `2026-12-13T22:05:55.104176+00:00`_
 
 ## Overview
 
 - **Providers:** 3 / 36 working
 - **Models discovered:** 204
 - **Tests run:** 204
-- **Successful:** 16 (7.84%)
-- **Avg response time (OK):** 21.197s
+- **Successful:** 17 (8.33%)
+- **Avg response time (OK):** 25.889s
 
 ## Results by capability
 
 | Capability | Working |
 | --- | ---: |
 | text | 15 |
-| image | 1 |
+| image | 2 |
 | audio | 0 |
 | video | 0 |
 
@@ -25,20 +25,20 @@ _Generated: `2026-12-12T22:48:28.412287+00:00`_
 | --- | ---: |
 | `exception` | 81 |
 | `invalid` | 45 |
-| `timeout` | 42 |
-| `ok` | 16 |
-| `api_error` | 12 |
-| `empty` | 4 |
-| `rate_limited` | 2 |
-| `http_error` | 2 |
+| `timeout` | 43 |
+| `ok` | 17 |
+| `api_error` | 11 |
+| `empty` | 5 |
+| `rate_limited` | 1 |
+| `http_error` | 1 |
 
 ## Providers
 
 | Provider | Models | OK | Fail | Avg time | Capabilities | Status |
 | --- | ---: | ---: | ---: | ---: | --- | :---: |
-| [ BlackForestLabs_Flux1Dev ](providers/BlackForestLabs_Flux1Dev.md) | 2 | 1 | 1 | 42.21s | image | ✅ |
-| [ Gemini ](providers/Gemini.md) | 17 | 14 | 3 | 21.08s | text | ✅ |
-| [ Yqcloud ](providers/Yqcloud.md) | 1 | 1 | 0 | 1.82s | text | ✅ |
+| [ BlackForestLabs_Flux1Dev ](providers/BlackForestLabs_Flux1Dev.md) | 2 | 2 | 0 | 42.77s | image | ✅ |
+| [ Gemini ](providers/Gemini.md) | 17 | 14 | 3 | 22.38s | text | ✅ |
+| [ Yqcloud ](providers/Yqcloud.md) | 1 | 1 | 0 | 41.32s | text | ✅ |
 | [ BlackForestLabs_Flux1KontextDev ](providers/BlackForestLabs_Flux1KontextDev.md) | 0 | 0 | 0 | — | — | ❌ |
 | [ CachedSearch ](providers/CachedSearch.md) | 0 | 0 | 0 | — | — | ❌ |
 | [ Claude ](providers/Claude.md) | 0 | 0 | 0 | — | — | ❌ |
