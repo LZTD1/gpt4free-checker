@@ -3,27 +3,12 @@
 - **Label:** BlackForestLabs Flux-1-Dev
 - **URL:** https://black-forest-labs-flux-1-dev.hf.space
 - **Models:** 2
-- **Working tests:** 2 / 2
-- **Avg response time:** 22.25s
+- **Working tests:** 0 / 2
+- **Avg response time:** —
 
 ## Per-model results
 
 | Model | Capability | Status | Time | Notes |
 | --- | --- | :---: | ---: | --- |
-| `flux` | image | ✅ `ok` | 22.31s | Valid image generation output |
-| `flux-dev` | image | ✅ `ok` | 22.20s | Valid image generation output |
-
-## Sample successful responses
-
-### `flux-dev` — image
-
-```
-/media/1797465181_a_single_red_apple_on_a_white_background,_minimalist_e1758cca4288a911.webp?url=htt
-```
-
-### `flux` — image
-
-```
-/media/1797465224_a_single_red_apple_on_a_white_background,_minimalist_ae69c122c525c861.webp?url=htt
-```
-
+| `flux` | image | ❌ `api_error` | 0.31s | ResponseError: You have exceeded your ZeroGPU quota (112s requested vs. 109s left). Try again in 23:31:51. Authenticate with a Hugging Face token for more quota |
+| `flux-dev` | image | ❌ `api_error` | 0.32s | ResponseError: You have exceeded your ZeroGPU quota (112s requested vs. 109s left). Try again in 23:32:34. Authenticate with a Hugging Face token for more quota |

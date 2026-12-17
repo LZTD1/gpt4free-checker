@@ -2,109 +2,18 @@
   "text": [
     {
       "provider": "Gemini",
-      "model": "gemini-3.5-flash-lite",
-      "capability": "text",
-      "response_time": 22.013
-    },
-    {
-      "provider": "Gemini",
-      "model": "gemini-2.0",
-      "capability": "text",
-      "response_time": 20.483
-    },
-    {
-      "provider": "Gemini",
-      "model": "gemini-2.0-flash",
-      "capability": "text",
-      "response_time": 21.015
-    },
-    {
-      "provider": "Gemini",
-      "model": "gemini-2.0-flash-thinking",
-      "capability": "text",
-      "response_time": 21.899
-    },
-    {
-      "provider": "Gemini",
       "model": "gemini-2.0-flash-thinking-with-apps",
       "capability": "text",
-      "response_time": 22.014
-    },
-    {
-      "provider": "Gemini",
-      "model": "gemini-2.5-flash",
-      "capability": "text",
-      "response_time": 20.239
-    },
-    {
-      "provider": "Gemini",
-      "model": "gemini-3.1-flash-lite",
-      "capability": "text",
-      "response_time": 21.014
-    },
-    {
-      "provider": "Gemini",
-      "model": "gemini-3.5-flash",
-      "capability": "text",
-      "response_time": 22.493
-    },
-    {
-      "provider": "Gemini",
-      "model": "gemini-3.5-flash-thinking",
-      "capability": "text",
-      "response_time": 22.012
-    },
-    {
-      "provider": "Gemini",
-      "model": "gemini-3.6-flash-thinking",
-      "capability": "text",
-      "response_time": 21.012
-    },
-    {
-      "provider": "Gemini",
-      "model": "gemini-auto",
-      "capability": "text",
-      "response_time": 20.273
-    },
-    {
-      "provider": "Gemini",
-      "model": "gemini-3.5-flash-thinking-lite",
-      "capability": "text",
-      "response_time": 21.015
-    },
-    {
-      "provider": "Gemini",
-      "model": "gemini-3.5-flash-lite-thinking",
-      "capability": "text",
-      "response_time": 22.122
-    },
-    {
-      "provider": "Gemini",
-      "model": "gemini-flash-lite",
-      "capability": "text",
-      "response_time": 22.012
+      "response_time": 21.026
     },
     {
       "provider": "Yqcloud",
       "model": "gpt-4",
       "capability": "text",
-      "response_time": 41.242
+      "response_time": 21.023
     }
   ],
-  "image": [
-    {
-      "provider": "BlackForestLabs_Flux1Dev",
-      "model": "flux-dev",
-      "capability": "image",
-      "response_time": 22.199
-    },
-    {
-      "provider": "BlackForestLabs_Flux1Dev",
-      "model": "flux",
-      "capability": "image",
-      "response_time": 22.309
-    }
-  ],
+  "image": [],
   "audio": [],
   "video": []
 }
