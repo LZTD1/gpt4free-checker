@@ -10,5 +10,5 @@
 
 | Model | Capability | Status | Time | Notes |
 | --- | --- | :---: | ---: | --- |
-| `deepseek` | text | ❌ `exception` | 0.86s | ResponseStatusError: Response 400: HTML content |
-| `deepseek-v3` | text | ❌ `exception` | 1.13s | ResponseStatusError: Response 400: HTML content |
+| `deepseek` | text | ❌ `exception` | 0.62s | ResponseStatusError: Response 400: HTML content |
+| `deepseek-v3` | text | ❌ `exception` | 0.65s | ResponseStatusError: Response 400: HTML content |
