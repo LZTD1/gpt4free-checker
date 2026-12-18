@@ -10,7 +10,7 @@
 
 | Model | Capability | Status | Time | Notes |
 | --- | --- | :---: | ---: | --- |
-| `pi` | text | ❌ `exception` | 43.79s | Exception: 
+| `pi` | text | ❌ `exception` | 44.52s | Exception: 
                 ---------------------
                 Failed to connect to browser
                 ---------------------
