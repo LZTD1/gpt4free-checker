@@ -10,4 +10,4 @@
 
 | Model | Capability | Status | Time | Notes |
 | --- | --- | :---: | ---: | --- |
-| `sd-3.5-large` | image | ❌ `exception` | 0.19s | ClientResponseError: 503, message='Service Unavailable', url='https://stabilityai-stable-diffusion-3-5-large.hf.space/gradio_api/call/infer' |
+| `sd-3.5-large` | image | ❌ `exception` | 0.06s | ClientResponseError: 503, message='Service Unavailable', url='https://stabilityai-stable-diffusion-3-5-large.hf.space/gradio_api/call/infer' |
