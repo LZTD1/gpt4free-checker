@@ -12,6 +12,6 @@
 | --- | --- | :---: | ---: | --- |
 | `chat` | text | ❌ `invalid` | 0.13s | expected 'PONG', got: '### Copilot moved to a new app\n\n- Install the new Copilot app (needs iOS 26 or A' |
 | `reasoning` | text | ❌ `invalid` | 0.12s | expected 'PONG', got: '### Copilot moved to a new app\n\n- Install the new Copilot app (needs iOS 26 or A' |
-| `search` | text | ❌ `invalid` | 0.14s | expected 'PONG', got: '### Copilot moved to a new app\n\n- Install the new Copilot app (needs iOS 26 or A' |
-| `smart` | text | ❌ `invalid` | 0.13s | expected 'PONG', got: '### Copilot moved to a new app\n\n- Install the new Copilot app (needs iOS 26 or A' |
-| `study` | text | ❌ `invalid` | 0.12s | expected 'PONG', got: '### Copilot moved to a new app\n\n- Install the new Copilot app (needs iOS 26 or A' |
+| `search` | text | ❌ `invalid` | 20.15s | expected 'PONG', got: '### Copilot moved to a new app\n\n- Install the new Copilot app (needs iOS 26 or A' |
+| `smart` | text | ❌ `invalid` | 0.12s | expected 'PONG', got: '### Copilot moved to a new app\n\n- Install the new Copilot app (needs iOS 26 or A' |
+| `study` | text | ❌ `invalid` | 0.14s | expected 'PONG', got: '### Copilot moved to a new app\n\n- Install the new Copilot app (needs iOS 26 or A' |
