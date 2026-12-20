@@ -1,7 +1,8 @@
 # Daily Change Report (Diff)
 
 ## Newly Working ✅
-- **BlackForestLabs_Flux1Dev** / `flux-dev` (image)
+- **Yqcloud** / `gpt-4` (text)
 
 ## Newly Broken ❌
-- **Yqcloud** / `gpt-4` (text)
+- **BlackForestLabs_Flux1Dev** / `flux` (image)
+- **BlackForestLabs_Flux1Dev** / `flux-dev` (image)
