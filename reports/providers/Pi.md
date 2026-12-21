@@ -10,4 +10,8 @@
 
 | Model | Capability | Status | Time | Notes |
 | --- | --- | :---: | ---: | --- |
-| `pi` | text | ❌ `timeout` | 64.96s | Timeout limit exceeded |
+| `pi` | text | ❌ `exception` | 43.56s | Exception: 
+                ---------------------
+                Failed to connect to browser
+                ---------------------
+                One of the  |
