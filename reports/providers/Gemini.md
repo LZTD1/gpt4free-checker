@@ -4,29 +4,29 @@
 - **URL:** https://gemini.google.com
 - **Models:** 17
 - **Working tests:** 14 / 17
-- **Avg response time:** 21.18s
+- **Avg response time:** 37.15s
 
 ## Per-model results
 
 | Model | Capability | Status | Time | Notes |
 | --- | --- | :---: | ---: | --- |
-| `gemini-2.0` | text | ✅ `ok` | 21.55s | contains expected token 'PONG' |
-| `gemini-2.0-flash` | text | ✅ `ok` | 22.02s | contains expected token 'PONG' |
-| `gemini-2.0-flash-thinking` | text | ✅ `ok` | 20.17s | contains expected token 'PONG' |
-| `gemini-2.0-flash-thinking-with-apps` | text | ✅ `ok` | 22.02s | contains expected token 'PONG' |
-| `gemini-2.5-flash` | text | ✅ `ok` | 21.03s | contains expected token 'PONG' |
-| `gemini-3.1-flash-lite` | text | ✅ `ok` | 21.03s | contains expected token 'PONG' |
-| `gemini-3.5-flash` | text | ✅ `ok` | 20.20s | contains expected token 'PONG' |
-| `gemini-3.5-flash-lite` | text | ✅ `ok` | 22.03s | contains expected token 'PONG' |
-| `gemini-3.5-flash-lite-thinking` | text | ✅ `ok` | 20.79s | contains expected token 'PONG' |
-| `gemini-3.5-flash-thinking` | text | ✅ `ok` | 20.26s | contains expected token 'PONG' |
-| `gemini-3.5-flash-thinking-lite` | text | ✅ `ok` | 20.29s | contains expected token 'PONG' |
-| `gemini-3.6-flash-thinking` | text | ✅ `ok` | 22.02s | contains expected token 'PONG' |
-| `gemini-auto` | text | ✅ `ok` | 21.02s | contains expected token 'PONG' |
-| `gemini-flash-lite` | text | ✅ `ok` | 22.03s | contains expected token 'PONG' |
+| `gemini-2.0` | text | ✅ `ok` | 43.28s | contains expected token 'PONG' |
+| `gemini-2.0-flash` | text | ✅ `ok` | 22.03s | contains expected token 'PONG' |
+| `gemini-2.0-flash-thinking` | text | ✅ `ok` | 43.05s | contains expected token 'PONG' |
+| `gemini-2.0-flash-thinking-with-apps` | text | ✅ `ok` | 20.19s | contains expected token 'PONG' |
+| `gemini-2.5-flash` | text | ✅ `ok` | 44.22s | contains expected token 'PONG' |
+| `gemini-3.1-flash-lite` | text | ✅ `ok` | 41.23s | contains expected token 'PONG' |
+| `gemini-3.5-flash` | text | ✅ `ok` | 42.47s | contains expected token 'PONG' |
+| `gemini-3.5-flash-lite` | text | ✅ `ok` | 44.45s | contains expected token 'PONG' |
+| `gemini-3.5-flash-lite-thinking` | text | ✅ `ok` | 43.44s | contains expected token 'PONG' |
+| `gemini-3.5-flash-thinking` | text | ✅ `ok` | 44.18s | contains expected token 'PONG' |
+| `gemini-3.5-flash-thinking-lite` | text | ✅ `ok` | 22.66s | contains expected token 'PONG' |
+| `gemini-3.6-flash-thinking` | text | ✅ `ok` | 44.49s | contains expected token 'PONG' |
+| `gemini-auto` | text | ✅ `ok` | 22.03s | contains expected token 'PONG' |
+| `gemini-flash-lite` | text | ✅ `ok` | 42.39s | contains expected token 'PONG' |
 | `gemini-2.5-pro` | text | ❌ `api_error` | 0.00s | MissingAuthError: Gemini session is unauthenticated; model 'gemini-3.1-pro' would fall back to Flash |
 | `gemini-3.1-pro` | text | ❌ `api_error` | 0.00s | MissingAuthError: Gemini session is unauthenticated; model 'gemini-3.1-pro' would fall back to Flash |
-| `gemini-3.6-flash` | image | ❌ `exception` | 20.17s | NoMediaResponseError: No media response from Gemini |
+| `gemini-3.6-flash` | image | ❌ `exception` | 20.46s | NoMediaResponseError: No media response from Gemini |
 
 ## Sample successful responses
 
