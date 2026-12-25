@@ -10,7 +10,7 @@
 
 | Model | Capability | Status | Time | Notes |
 | --- | --- | :---: | ---: | --- |
-| `Copilot` | text | ❌ `timeout` | 64.92s | Timeout limit exceeded |
-| `Smart (GPT-5)` | text | ❌ `timeout` | 64.97s | Timeout limit exceeded |
-| `Study` | text | ❌ `timeout` | 63.22s | Timeout limit exceeded |
-| `Think Deeper` | text | ❌ `timeout` | 47.45s | Timeout limit exceeded |
+| `Copilot` | text | ❌ `timeout` | 45.00s | Timeout limit exceeded |
+| `Smart (GPT-5)` | text | ❌ `timeout` | 64.65s | Timeout limit exceeded |
+| `Study` | text | ❌ `timeout` | 64.82s | Timeout limit exceeded |
+| `Think Deeper` | text | ❌ `timeout` | 64.64s | Timeout limit exceeded |
