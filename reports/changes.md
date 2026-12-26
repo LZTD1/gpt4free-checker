@@ -1,19 +1,7 @@
 # Daily Change Report (Diff)
 
 ## Newly Working ✅
-- **Gemini** / `gemini-2.0` (text)
-- **Gemini** / `gemini-2.0-flash` (text)
-- **Gemini** / `gemini-2.0-flash-thinking-with-apps` (text)
-- **Gemini** / `gemini-2.5-flash` (text)
-- **Gemini** / `gemini-3.1-flash-lite` (text)
-- **Gemini** / `gemini-3.5-flash` (text)
-- **Gemini** / `gemini-3.5-flash-lite` (text)
-- **Gemini** / `gemini-3.5-flash-lite-thinking` (text)
-- **Gemini** / `gemini-3.5-flash-thinking-lite` (text)
-- **Gemini** / `gemini-3.6-flash-thinking` (text)
-- **Gemini** / `gemini-auto` (text)
-- **Gemini** / `gemini-flash-lite` (text)
+- **Yqcloud** / `gpt-4` (text)
 
 ## Newly Broken ❌
-- **Perplexity** / `pplx_beta` (text)
-- **Yqcloud** / `gpt-4` (text)
+_No working models broke since last run._
