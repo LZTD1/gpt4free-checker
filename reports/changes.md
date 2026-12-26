@@ -1,9 +1,6 @@
 # Daily Change Report (Diff)
 
 ## Newly Working ✅
-- **Perplexity** / `pplx_beta` (text)
-
-## Newly Broken ❌
 - **Gemini** / `gemini-2.0` (text)
 - **Gemini** / `gemini-2.0-flash` (text)
 - **Gemini** / `gemini-2.0-flash-thinking-with-apps` (text)
@@ -16,3 +13,7 @@
 - **Gemini** / `gemini-3.6-flash-thinking` (text)
 - **Gemini** / `gemini-auto` (text)
 - **Gemini** / `gemini-flash-lite` (text)
+
+## Newly Broken ❌
+- **Perplexity** / `pplx_beta` (text)
+- **Yqcloud** / `gpt-4` (text)
