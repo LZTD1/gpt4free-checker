@@ -1,20 +1,20 @@
 # g4f providers — daily test report
 
-_Generated: `2026-12-27T13:52:38.857531+00:00`_
+_Generated: `2026-12-27T22:59:44.225984+00:00`_
 
 ## Overview
 
-- **Providers:** 3 / 36 working
+- **Providers:** 2 / 36 working
 - **Models discovered:** 204
 - **Tests run:** 204
-- **Successful:** 17 (8.33%)
-- **Avg response time (OK):** 20.469s
+- **Successful:** 16 (7.84%)
+- **Avg response time (OK):** 22.633s
 
 ## Results by capability
 
 | Capability | Working |
 | --- | ---: |
-| text | 15 |
+| text | 14 |
 | image | 2 |
 | audio | 0 |
 | video | 0 |
@@ -24,21 +24,19 @@ _Generated: `2026-12-27T13:52:38.857531+00:00`_
 | Status | Count |
 | --- | ---: |
 | `exception` | 80 |
-| `invalid` | 44 |
+| `invalid` | 45 |
 | `timeout` | 42 |
-| `ok` | 17 |
+| `ok` | 16 |
 | `api_error` | 11 |
+| `rate_limited` | 5 |
 | `empty` | 5 |
-| `rate_limited` | 4 |
-| `http_error` | 1 |
 
 ## Providers
 
 | Provider | Models | OK | Fail | Avg time | Capabilities | Status |
 | --- | ---: | ---: | ---: | ---: | --- | :---: |
-| [ BlackForestLabs_Flux1Dev ](providers/BlackForestLabs_Flux1Dev.md) | 2 | 2 | 0 | 22.31s | image | ✅ |
-| [ Gemini ](providers/Gemini.md) | 17 | 14 | 3 | 20.10s | text | ✅ |
-| [ Yqcloud ](providers/Yqcloud.md) | 1 | 1 | 0 | 22.01s | text | ✅ |
+| [ BlackForestLabs_Flux1Dev ](providers/BlackForestLabs_Flux1Dev.md) | 2 | 2 | 0 | 42.68s | image | ✅ |
+| [ Gemini ](providers/Gemini.md) | 17 | 14 | 3 | 19.77s | text | ✅ |
 | [ BlackForestLabs_Flux1KontextDev ](providers/BlackForestLabs_Flux1KontextDev.md) | 0 | 0 | 0 | — | — | ❌ |
 | [ CachedSearch ](providers/CachedSearch.md) | 0 | 0 | 0 | — | — | ❌ |
 | [ Claude ](providers/Claude.md) | 0 | 0 | 0 | — | — | ❌ |
@@ -72,3 +70,4 @@ _Generated: `2026-12-27T13:52:38.857531+00:00`_
 | [ Qwen ](providers/Qwen.md) | 23 | 0 | 23 | — | — | ❌ |
 | [ StabilityAI_SD35Large ](providers/StabilityAI_SD35Large.md) | 1 | 0 | 1 | — | — | ❌ |
 | [ TeachAnything ](providers/TeachAnything.md) | 1 | 0 | 1 | — | — | ❌ |
+| [ Yqcloud ](providers/Yqcloud.md) | 1 | 0 | 1 | — | — | ❌ |
