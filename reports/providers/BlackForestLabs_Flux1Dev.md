@@ -3,27 +3,21 @@
 - **Label:** BlackForestLabs Flux-1-Dev
 - **URL:** https://black-forest-labs-flux-1-dev.hf.space
 - **Models:** 2
-- **Working tests:** 2 / 2
-- **Avg response time:** 42.76s
+- **Working tests:** 1 / 2
+- **Avg response time:** 42.80s
 
 ## Per-model results
 
 | Model | Capability | Status | Time | Notes |
 | --- | --- | :---: | ---: | --- |
-| `flux` | image | ✅ `ok` | 43.38s | Valid image generation output |
-| `flux-dev` | image | ✅ `ok` | 42.13s | Valid image generation output |
+| `flux-dev` | image | ✅ `ok` | 42.80s | Valid image generation output |
+| `flux` | image | ❌ `api_error` | 0.33s | ResponseError: You have exceeded your ZeroGPU runs limit. Authenticate with a Hugging Face token for more quota - https://huggingface.co/settings/tokens |
 
 ## Sample successful responses
 
 ### `flux-dev` — image
 
 ```
-/media/1798673178_a_single_red_apple_on_a_white_background,_minimalist_1d658c30855d9e93.webp?url=htt
-```
-
-### `flux` — image
-
-```
-/media/1798673240_a_single_red_apple_on_a_white_background,_minimalist_b8fed2070942d55c.webp?url=htt
+/media/1798726463_a_single_red_apple_on_a_white_background,_minimalist_2c04e4469682e9df.webp?url=htt
 ```
 
