@@ -4,13 +4,13 @@
 - **URL:** https://chat9.yqcloud.top
 - **Models:** 1
 - **Working tests:** 1 / 1
-- **Avg response time:** 44.33s
+- **Avg response time:** 41.07s
 
 ## Per-model results
 
 | Model | Capability | Status | Time | Notes |
 | --- | --- | :---: | ---: | --- |
-| `gpt-4` | text | ✅ `ok` | 44.33s | contains expected token 'PONG' |
+| `gpt-4` | text | ✅ `ok` | 41.07s | contains expected token 'PONG' |
 
 ## Sample successful responses
 

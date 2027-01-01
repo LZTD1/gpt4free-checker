@@ -1,21 +1,21 @@
 # g4f providers — daily test report
 
-_Generated: `2026-12-31T15:14:01.970662+00:00`_
+_Generated: `2027-01-01T00:18:20.949160+00:00`_
 
 ## Overview
 
-- **Providers:** 4 / 36 working
+- **Providers:** 2 / 36 working
 - **Models discovered:** 204
 - **Tests run:** 204
-- **Successful:** 17 (8.33%)
-- **Avg response time (OK):** 21.556s
+- **Successful:** 3 (1.47%)
+- **Avg response time (OK):** 27.705s
 
 ## Results by capability
 
 | Capability | Working |
 | --- | ---: |
-| text | 16 |
-| image | 1 |
+| text | 3 |
+| image | 0 |
 | audio | 0 |
 | video | 0 |
 
@@ -23,22 +23,22 @@ _Generated: `2026-12-31T15:14:01.970662+00:00`_
 
 | Status | Count |
 | --- | ---: |
-| `exception` | 81 |
-| `invalid` | 44 |
-| `timeout` | 43 |
-| `ok` | 17 |
-| `api_error` | 12 |
+| `exception` | 80 |
+| `invalid` | 45 |
+| `timeout` | 42 |
+| `rate_limited` | 15 |
+| `api_error` | 13 |
 | `empty` | 5 |
-| `rate_limited` | 2 |
+| `ok` | 3 |
+| `http_error` | 1 |
 
 ## Providers
 
 | Provider | Models | OK | Fail | Avg time | Capabilities | Status |
 | --- | ---: | ---: | ---: | ---: | --- | :---: |
-| [ BlackForestLabs_Flux1Dev ](providers/BlackForestLabs_Flux1Dev.md) | 2 | 1 | 1 | 42.80s | image | ✅ |
-| [ Gemini ](providers/Gemini.md) | 17 | 14 | 3 | 19.78s | text | ✅ |
-| [ Perplexity ](providers/Perplexity.md) | 46 | 1 | 45 | 2.45s | text | ✅ |
-| [ Yqcloud ](providers/Yqcloud.md) | 1 | 1 | 0 | 44.33s | text | ✅ |
+| [ Gemini ](providers/Gemini.md) | 17 | 2 | 15 | 21.02s | text | ✅ |
+| [ Yqcloud ](providers/Yqcloud.md) | 1 | 1 | 0 | 41.07s | text | ✅ |
+| [ BlackForestLabs_Flux1Dev ](providers/BlackForestLabs_Flux1Dev.md) | 2 | 0 | 2 | — | — | ❌ |
 | [ BlackForestLabs_Flux1KontextDev ](providers/BlackForestLabs_Flux1KontextDev.md) | 0 | 0 | 0 | — | — | ❌ |
 | [ CachedSearch ](providers/CachedSearch.md) | 0 | 0 | 0 | — | — | ❌ |
 | [ Claude ](providers/Claude.md) | 0 | 0 | 0 | — | — | ❌ |
@@ -63,6 +63,7 @@ _Generated: `2026-12-31T15:14:01.970662+00:00`_
 | [ OpenaiChat ](providers/OpenaiChat.md) | 17 | 0 | 17 | — | — | ❌ |
 | [ OpenAIFM ](providers/OpenAIFM.md) | 17 | 0 | 17 | — | — | ❌ |
 | [ OperaAria ](providers/OperaAria.md) | 2 | 0 | 2 | — | — | ❌ |
+| [ Perplexity ](providers/Perplexity.md) | 46 | 0 | 46 | — | — | ❌ |
 | [ PhindAi ](providers/PhindAi.md) | 2 | 0 | 2 | — | — | ❌ |
 | [ Pi ](providers/Pi.md) | 1 | 0 | 1 | — | — | ❌ |
 | [ Pollinations ](providers/Pollinations.md) | 0 | 0 | 0 | — | — | ❌ |
